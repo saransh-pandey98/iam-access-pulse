@@ -3,6 +3,8 @@ revendor:
 	@go mod vendor -v
 	@go mod verify
 
+PORT ?= 6767
+
 # ============================================
 # Access Pulse - IAM Analysis Dashboard
 # ============================================
@@ -15,11 +17,11 @@ demo:
 	@echo "============================================"
 	@echo "Dashboard: http://localhost:$(PORT)"
 	@echo ""
-	@go run services/cmd/dashboard/main.go -mode=demo -port=$(PORT)
+	@go run services/main.go -mode=demo -port=$(PORT)
 
 .PHONY: dashboard
 dashboard:
-	@go run services/cmd/dashboard/main.go -mode=server -port=$(PORT)
+	@go run services/main.go -mode=server -port=$(PORT)
 
 .PHONY: build-dashboard
 build-dashboard:
