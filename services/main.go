@@ -13,9 +13,9 @@ import (
 	log "github.com/sirupsen/logrus"
 
 	"github.com/nutanix-core/iam-analytics-sensor/services/config"
+	"github.com/nutanix-core/iam-analytics-sensor/services/server/postgres"
 	"github.com/saransh-pandey98/iam-access-pulse/services/server/analyzer"
 	"github.com/saransh-pandey98/iam-access-pulse/services/server/api"
-	"github.com/saransh-pandey98/iam-access-pulse/services/server/postgres"
 )
 
 const DefaultHTTPPort = 6767

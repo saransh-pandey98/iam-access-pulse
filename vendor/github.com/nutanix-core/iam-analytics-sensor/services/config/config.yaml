@@ -1,0 +1,20 @@
+db:
+  db_type: postgres
+  config:
+    database: iam_db
+    searchPathThemis: iam-themis
+    searchPathAuthn: iam-user-authn
+    user: iam-analytics-sensor
+    host: 127.0.0.1
+    port: 5432
+    tls_mode: disable
+    ssl:
+      mode: disable
+      caFile: /etc/db_secrets/ca.crt
+      keyFile: /etc/db_secrets/tls.key
+      certFile: /etc/db_secrets/tls.crt
+
+zeus:
+  zeusPort: 9876
+  zkSvc: "zk"
+  iamEnabledZkpath: "/appliance/logical/iam_flags/iam_v2_enabled"
